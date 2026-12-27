@@ -1,4 +1,4 @@
-const L=[...document.querySelectorAll(".fotos a")],G=document.getElementById("gross"),I=G.querySelector("img"),R=G.querySelector(".rahmen"),N=G.querySelector(".nr"),V=G.querySelector(".vor"),Z=G.querySelector(".zurueck"),M=G.querySelector(".lupe");let k=0;
+const L=[...document.querySelectorAll(".fotos a")].filter(a=>a.querySelector("img")),G=document.getElementById("gross"),I=G.querySelector("img"),R=G.querySelector(".rahmen"),N=G.querySelector(".nr"),V=G.querySelector(".vor"),Z=G.querySelector(".zurueck"),M=G.querySelector(".lupe");let k=0;
 const lupe=an=>{G.classList.toggle("nah",an);M.textContent=an?"Kleiner":"Größer"};
 const zeig=n=>{k=(n+L.length)%L.length;lupe(false);I.src=L[k].href;I.alt=L[k].querySelector("img").alt;N.textContent="Foto "+(k+1)+" von "+L.length;R.scrollTo(0,0)};
 L.forEach((a,n)=>a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();zeig(n);G.showModal()}));
