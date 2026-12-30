@@ -122,3 +122,5 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 @media(max-width:600px){#berthold.mitbild{grid-template-columns:minmax(0,1fr);gap:1rem}#berthold img{max-width:10.5rem}}
 .weiter{display:none}@media(max-width:800px){.weiter{display:grid;gap:1rem;justify-items:start}.weiter .blaettern{width:100%}}@media print{.weiter{display:none}}
 .kwink{position:absolute;left:50%;bottom:1.5rem;transform:translateX(-50%);z-index:1;margin:0;padding:.6rem 1.1rem;background:#12171ce6;color:#fff;font-size:1rem;white-space:nowrap;pointer-events:none}.kwink[hidden]{display:none}
+/* Angaben zum Stück und Quellen auf den Briefseiten: so klein wie die Quellen auf der Startseite */
+.abschrift>dl{font-size:.88rem;line-height:1.45;gap:.3rem 1rem}.abschrift .zeit .q{font-size:.88rem;line-height:1.45}
