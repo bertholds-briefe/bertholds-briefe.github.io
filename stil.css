@@ -56,8 +56,8 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .schrift{display:block}.schrift img{width:100%;height:auto;max-height:30rem;object-fit:cover}
 .herkunft{max-width:1400px;margin:auto;padding:.7rem clamp(1rem,4vw,3.5rem) 0;font-size:.95rem;color:var(--leise)}
 .titel{max-width:1400px;margin:auto;padding:clamp(2rem,4.5vw,4rem) clamp(1rem,4vw,3.5rem) clamp(1.5rem,3vw,3rem);display:grid;grid-template-columns:1.35fr 1fr;gap:1.5rem clamp(2rem,5vw,5rem);align-items:end}.titel h1{font-size:clamp(2.35rem,5.6vw,5rem);color:var(--kopier)}.titel p{font-size:1.2rem;margin:0}.titel .tasten{margin-top:1.4rem}
-.spaeter{display:grid;grid-template-columns:17rem minmax(0,24rem);gap:2rem;align-items:end;margin:1rem 0 3rem}.spaeter img{width:100%;height:auto}.spaeter b{display:block;font:500 1.6rem/1.25 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;margin-bottom:.4rem}
-@media(max-width:800px){.titel{grid-template-columns:minmax(0,1fr)}.spaeter{grid-template-columns:minmax(0,1fr);gap:1rem}.spaeter img{max-width:15rem}}
+
+@media(max-width:800px){.titel{grid-template-columns:minmax(0,1fr)}}
 
 .baum{width:min(1240px,calc(100vw - 4rem));margin-left:50%;transform:translateX(-50%)}.baumbild{display:block;width:100%;height:auto;margin:1.2rem 0;fill:none}.baumbild path{stroke:var(--leise);stroke-width:1.5}.baumbild .verm{stroke-dasharray:5 5}
 .baumbild text{text-anchor:middle;fill:var(--tinte)}.baumbild .n{font:600 18px "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}.baumbild a{fill:var(--kopier)}.baumbild a:hover{text-decoration:underline}.baumbild .z{font-size:15px;fill:var(--leise)}.baumbild .ehe{font-size:21px}.baumbild .haupt .n{font-size:23px}
@@ -66,7 +66,7 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 
 /* Dunkle Ansicht */
 .dunkel{--zitat:#d8cdee;--feld:#10151a;--auf:#17121f;--blatt:#171c22;--tinte:#e3e7eb;--kopier:#bda8ee;--schiefer:#3a4654;--hell:#222a33;--linie:#38434e;--leise:#a7b3be;color-scheme:dark}
-.dunkel .schrift img{filter:brightness(.8)}.dunkel .atlas,.dunkel .fotos img,.dunkel .bild img,.dunkel .mensch img,.dunkel .spaeter img{filter:brightness(.9)}
+.dunkel .schrift img{filter:brightness(.8)}.dunkel .atlas,.dunkel .fotos img,.dunkel .bild img{filter:brightness(.9)}.dunkel .portraet img,.dunkel .mensch img{filter:grayscale(1) brightness(.9)}
 @media print{.dunkel{--blatt:#fff;--tinte:#000;--kopier:#000;--leise:#444;--hell:#eee;--linie:#999}.kapitel,.sprung{display:none!important}}
 
 /* Kopf und Wege durch die Seite */
@@ -107,3 +107,13 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .station h2:focus{outline:0}
 /* Quellen in den Kästen: bewusst klein, aber noch lesbar */
 .station .q{font-size:.88rem;line-height:1.45}
+
+/* Porträts, 30.12.2026 */
+.portraet{margin:0;display:grid;grid-template-columns:10rem 13.5rem;gap:1.1rem;align-items:end}.portraet img{width:100%;height:auto;aspect-ratio:5/7;object-fit:cover}.portraet img,.mensch img{filter:grayscale(1)}.portraet figcaption{font-size:.95rem;line-height:1.45;color:var(--leise)}
+.stk.mitbild{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem clamp(1.5rem,4vw,4rem);max-width:1290px;align-items:start}
+.spaeter{display:grid;grid-template-columns:auto minmax(0,28rem);justify-content:start;gap:clamp(1.5rem,3vw,2.5rem);align-items:center;margin:1rem 0 3rem}.spaeter>p{font-size:1.2rem;line-height:1.55;margin:0}
+@media(max-width:800px){.stk.mitbild,.spaeter{grid-template-columns:minmax(0,1fr)}.portraet{grid-template-columns:8.5rem minmax(0,1fr);gap:1rem}}
+.mensch figure{margin:0}.mensch figcaption{font-size:.95rem;line-height:1.45;color:var(--leise);margin-top:.5rem}#selma.mitbild{grid-template-columns:15rem 1fr}
+@media(max-width:700px){#selma.mitbild{grid-template-columns:minmax(0,1fr)}#selma figure{max-width:17rem}}
+.jungvolk{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:1.4rem;align-items:start;margin-top:.6rem}.jungvolk img{width:100%;height:auto}.dunkel .jungvolk img{filter:brightness(.9)}
+@media(max-width:1000px){.jungvolk{grid-template-columns:minmax(0,1fr)}.jungvolk img{max-width:13rem}}
