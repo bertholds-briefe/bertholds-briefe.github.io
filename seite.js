@@ -18,8 +18,10 @@ L.forEach((a,i)=>i==n?a.setAttribute("aria-current","true"):a.removeAttribute("a
 addEventListener("scroll",wo,{passive:true});addEventListener("resize",wo);wo()}
 const G=document.getElementById("kgross");
 if(G){const P=document.querySelector(".blattkarte"),R=G.querySelector(".krahmen"),V=P.firstElementChild,X=document.querySelector(".kzoom"),M=G.querySelector(".kweit"),Q=G.querySelector(".knah"),ST=[1,1.6,2.4,3.6],WK=G.querySelector(".kwink");let s=1;
+const naechste=e=>{const a=e.target.closest("a");if(a)return a;let b=null,w=28;V.querySelectorAll("a").forEach(p=>{const r=p.getBoundingClientRect(),d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2);if(d<w){w=d;b=p}});return b}; // knapp daneben getippt: der nächste Punkt gilt
+P.addEventListener("click",e=>{if(e.target.closest("a"))return;const a=naechste(e);if(a){location.hash="";location.hash=a.getAttribute("href")}});
 const gr=n=>{const x=(R.scrollLeft+R.clientWidth/2)/R.scrollWidth,y=(R.scrollTop+R.clientHeight/2)/R.scrollHeight;s=n;V.style.width=Math.min(R.clientWidth,R.clientHeight)*ST[s]+"px";M.disabled=!s;Q.disabled=s==ST.length-1;R.scrollTo(x*R.scrollWidth-R.clientWidth/2,y*R.scrollHeight-R.clientHeight/2)};
 X.hidden=false;X.onclick=()=>{R.append(V);G.showModal();gr(0);WK.hidden=innerWidth>800;if(innerWidth<=800){gr(1);setTimeout(()=>R.addEventListener("scroll",()=>WK.hidden=true,{once:true}),400)}};M.onclick=()=>gr(Math.max(0,s-1));Q.onclick=()=>gr(Math.min(ST.length-1,s+1));
 G.querySelector(".kzu").onclick=()=>G.close();const zurueck=()=>{V.style.width="";P.append(V)};G.addEventListener("close",()=>{zurueck();X.focus({preventScroll:true})});
-R.addEventListener("click",e=>{const a=e.target.closest("a");if(a){e.preventDefault();G.close();location.hash="";location.hash=a.getAttribute("href")}})}
+R.addEventListener("click",e=>{const a=naechste(e);if(a){e.preventDefault();G.close();location.hash="";location.hash=a.getAttribute("href")}})}
 }

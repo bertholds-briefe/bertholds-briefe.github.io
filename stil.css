@@ -124,3 +124,23 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .kwink{position:absolute;left:50%;bottom:1.5rem;transform:translateX(-50%);z-index:1;margin:0;padding:.6rem 1.1rem;background:#12171ce6;color:#fff;font-size:1rem;white-space:nowrap;pointer-events:none}.kwink[hidden]{display:none}
 /* Angaben zum Stück und Quellen auf den Briefseiten: so klein wie die Quellen auf der Startseite */
 .abschrift>dl{font-size:.88rem;line-height:1.45;gap:.3rem 1rem}.abschrift .zeit .q{font-size:.88rem;line-height:1.45}
+
+/* Übersetzungen und Sprachheft „Yes, Sir“ */
+.aufdeutsch{color:var(--leise);margin-top:-.6rem}
+.deutsch{margin:2rem 0;padding-top:1.3rem;border-top:1px solid var(--linie)}.deutsch h2{margin:0 0 .7rem;font-size:1.35rem}
+.heftbild{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start;max-width:34rem;margin:.6rem 0 1.4rem}.heftbild img{width:100%;height:auto;display:block}.dunkel .heftbild img{filter:brightness(.9)}
+.saetze{list-style:none;margin:1.2rem 0;padding:0;max-width:36em}.saetze li{display:grid;gap:.1rem;padding:.7rem 0;border-top:1px solid var(--linie)}.saetze li:last-child{border-bottom:1px solid var(--linie)}.saetze i{color:var(--leise)}
+.bahn{max-width:52rem;margin:0 0 3rem}.bahn>div{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:center}.bahn img{width:100%;height:auto;display:block}.bahn p{max-width:36em;margin:1rem 0 0}.dunkel .bahn img{filter:brightness(.9)}@media(max-width:600px){.bahn>div{grid-template-columns:minmax(0,1fr)}}
+.schlusswort{font-size:1.2rem;line-height:1.55;max-width:32em;margin:0 0 3rem}
+
+/* Nach der Tiefenprüfung vom 31.12.2026 */
+.fotos img{height:auto}.bild.schmal{max-width:17rem}
+.farben,.menue{border-color:var(--leise)}.menue,nav.auf .farben{min-height:44px}
+@media(max-width:800px){.karte figure{display:flex;flex-direction:column;align-items:flex-start}.blattkarte{width:100%}.kzoom:not([hidden]){order:-1;margin:0 0 .8rem .6rem}}
+@media(max-width:600px){.titel{padding-top:1.1rem;gap:1rem}.titel p{font-size:1.12rem}.titel .tasten{margin-top:1rem}}
+/* Bildansicht am Handy: zwei Reihen statt drei, mehr Platz fürs Foto */
+@media(max-width:520px){#gross .leiste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;padding:.5rem}#gross .nr{grid-column:1/3;width:auto}#gross .zu{grid-column:3;grid-row:1}#gross .leiste button{min-height:44px;padding:.4rem .2rem}}
+/* Sehr schmale Bildschirme und stark vergrößerte Ansicht */
+.weiter,.blaettern,.blaettern .knopf{min-width:0}
+@media(max-width:350px){.portraet{grid-template-columns:minmax(0,1fr)}.portraet img{max-width:8.5rem}figcaption,h1,h2,h3,.blaettern .wer{overflow-wrap:anywhere;hyphens:auto}.blaettern{flex-direction:column}.blaettern .knopf{max-width:100%}}
+@media print{.ekopf a,.abschrift a{color:inherit;text-decoration:none}h1,h2,h3{break-after:avoid}.zeit{break-inside:avoid}}
