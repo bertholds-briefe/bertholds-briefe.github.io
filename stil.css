@@ -49,7 +49,7 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .rahmen{flex:1;min-height:0;overflow:auto;display:flex}.rahmen img{margin:auto;max-width:100%;max-height:100%;cursor:zoom-in}.nah .rahmen img{max-width:none;max-height:none;width:max(1500px,150vw);cursor:zoom-out}
 .mensch{border-top:1px solid var(--linie);padding:1.3rem 0;scroll-margin-top:5rem}.mensch h3{font-size:1.45rem;font-weight:600;margin:0;line-height:1.2}.mensch p{margin-bottom:.5rem;max-width:40em}.mitbild{display:grid;grid-template-columns:11rem 1fr;gap:1.6rem}.belege{font-size:.95rem}.mensch:target{background:var(--hell);padding-inline:1rem}
 @media(max-width:800px){.fotos,.abschrift{grid-column:1;grid-row:auto}.nurklein{display:inline-block}.leiste button{padding:.45rem .6rem}.leiste .nr{width:100%}.fotos{scroll-margin-top:4.5rem}}
-@media(max-width:520px){.mitbild{grid-template-columns:7.5rem 1fr;gap:1rem}.leiste{gap:.4rem;font-size:.95rem}}
+@media(max-width:520px){.leiste{gap:.4rem;font-size:.95rem}}
 @media print{.oben,.blaettern,.fotos,.unten,.tasten,.nurklein,#gross,#tipp{display:none!important}.einzel{display:block;padding:0}body{background:#fff;font-size:12pt}.abschrift{font-size:13pt;max-width:none}}
 
 
@@ -80,7 +80,7 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .abschrift .zeit{margin-top:2rem;font:1rem/1.6 "Avenir Next",Avenir,"Segoe UI",sans-serif}.zeit h2{font-size:1.3rem;font-weight:600;line-height:1.25;margin:0 0 .5rem}.stumm .q a{color:inherit}
 .vorweg{max-width:1400px;margin:auto;padding:3rem clamp(1rem,4vw,3.5rem);border-top:1px solid var(--linie);display:grid;grid-template-columns:1fr 1fr;gap:2rem clamp(1.5rem,4vw,4rem)}.vorweg h2{font-size:1.6rem;margin-bottom:.6rem}.vorweg p{max-width:36em}
 .unten{display:flex;flex-wrap:wrap;gap:.3rem 2.5rem}.unten p{margin:0}.prosa h2{scroll-margin-top:5rem}
-@media(max-width:1150px){html{scroll-padding-top:4rem}.js .menue{display:block}.js .oben nav{display:none;width:100%}.js .oben nav.auf{display:grid;gap:0}.js .oben nav.auf a{padding:.7rem 0;border-top:1px solid var(--linie);font-size:1.1rem}.js .oben nav.auf .farben{justify-self:start;margin-top:.7rem;padding:.55rem 1rem}}
+@media(max-width:1240px){html{scroll-padding-top:4rem}.js .menue{display:block}.js .oben nav{display:none;width:100%}.js .oben nav.auf{display:grid;gap:0}.js .oben nav.auf a{padding:.7rem 0;border-top:1px solid var(--linie);font-size:1.1rem}.js .oben nav.auf .farben{justify-self:start;margin-top:.7rem;padding:.55rem 1rem}}
 .titel .knopf{padding-inline:.95rem}.titel .tasten{gap:.6rem}
 @media(max-width:800px){.vorweg{grid-template-columns:minmax(0,1fr)}}
 .mehr{margin-bottom:2rem}.mehr summary{cursor:pointer;color:var(--kopier);font-weight:600;font-size:1.1rem;padding:.9rem 0;border-top:1px solid var(--linie)}.mehr summary:hover{text-decoration:underline;text-underline-offset:.2em}.mehr summary:focus-visible{outline:3px solid var(--kopier);outline-offset:3px}.mehr[open] summary{margin-bottom:1.6rem}
@@ -93,7 +93,7 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .stationen summary{cursor:pointer;color:var(--kopier);font-weight:600;padding:.8rem 0;border-top:1px solid var(--linie)}.stationen summary:focus-visible{outline:3px solid var(--kopier);outline-offset:3px}.stationen details p{color:var(--leise);margin-top:.6rem}
 .kzoom{display:none;margin-top:.9rem;font:inherit;font-weight:600;cursor:pointer}#kgross{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#12171c;color:#fff}#kgross[open]{display:flex;flex-direction:column}.krahmen{flex:1;min-height:0;overflow:auto;display:flex}.krahmen .atlas{flex:none;margin:auto}.leiste button:disabled{opacity:.4;cursor:default}
 .kapwahl{display:none;font:inherit;text-align:left;color:var(--tinte);background:none;border:0;padding:0;cursor:pointer;line-height:1.25}.kapwahl small{display:block;font-size:.9rem;color:var(--leise)}.kapwahl b{color:var(--kopier);font-weight:600}.kapwahl b::after{content:"";display:inline-block;width:.45em;height:.45em;margin-left:.55em;border:solid;border-width:0 2px 2px 0;transform:translateY(-.2em) rotate(45deg)}.kapwahl[aria-expanded=true] b::after{transform:translateY(.1em) rotate(225deg)}.kapwahl:focus-visible{outline:3px solid var(--kopier);outline-offset:3px}
-@media(max-width:1150px){html{scroll-padding-top:4.5rem}.kzoom:not([hidden]){display:inline-block}.oben{min-height:3.7rem;padding-block:.5rem;flex-wrap:wrap}.js .oben nav.auf{max-height:calc(100dvh - 5rem);overflow:auto}.js.imkapitel .marke{display:none}.js.imkapitel .kapwahl{display:block}
+@media(max-width:1240px){html{scroll-padding-top:4.5rem}.kzoom:not([hidden]){display:inline-block}.oben{min-height:3.7rem;padding-block:.5rem;flex-wrap:wrap}.js .oben nav.auf{max-height:calc(100dvh - 5rem);overflow:auto}.js.imkapitel .marke{display:none}.js.imkapitel .kapwahl{display:block}
 .js .kapitel{display:none;position:fixed;top:3.7rem;left:0;right:0;margin:0;max-height:calc(100dvh - 4rem);overflow:auto;box-shadow:0 1rem 2rem #0003}.js .kapitel.auf{display:block}.js .kapitel ol{display:block;counter-reset:k;padding-block:.3rem .6rem}.js .kapitel a{counter-increment:k;padding:.75rem 0;font-size:1.1rem;color:var(--tinte);border-bottom:1px solid var(--linie)}.js .kapitel a::before{content:counter(k) ". "}.js .kapitel a[aria-current]{color:var(--kopier);border-color:var(--linie)}}
 @media(max-width:800px){.station{padding-block:3.5rem 1.5rem}.karte li{padding-bottom:.45rem}.karte li span{display:inline}}
 #kgross{overflow:hidden}.krahmen{width:100%;min-width:0}.krahmen .atlas{max-width:none}
@@ -117,3 +117,8 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 @media(max-width:700px){#selma.mitbild{grid-template-columns:minmax(0,1fr)}#selma figure{max-width:17rem}}
 .jungvolk{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:1.4rem;align-items:start;margin-top:.6rem}.jungvolk img{width:100%;height:auto}.dunkel .jungvolk img{filter:brightness(.9)}
 @media(max-width:1000px){.jungvolk{grid-template-columns:minmax(0,1fr)}.jungvolk img{max-width:13rem}}
+
+/* Nach der Zweitmeinung vom 30.12.2026 */
+@media(max-width:600px){#berthold.mitbild{grid-template-columns:minmax(0,1fr);gap:1rem}#berthold img{max-width:10.5rem}}
+.weiter{display:none}@media(max-width:800px){.weiter{display:grid;gap:1rem;justify-items:start}.weiter .blaettern{width:100%}}@media print{.weiter{display:none}}
+.kwink{position:absolute;left:50%;bottom:1.5rem;transform:translateX(-50%);z-index:1;margin:0;padding:.6rem 1.1rem;background:#12171ce6;color:#fff;font-size:1rem;white-space:nowrap;pointer-events:none}.kwink[hidden]{display:none}
