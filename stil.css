@@ -144,3 +144,7 @@ dl{font:.95rem/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif;border-top:1px sol
 .weiter,.blaettern,.blaettern .knopf{min-width:0}
 @media(max-width:350px){.portraet{grid-template-columns:minmax(0,1fr)}.portraet img{max-width:8.5rem}figcaption,h1,h2,h3,.blaettern .wer{overflow-wrap:anywhere;hyphens:auto}.blaettern{flex-direction:column}.blaettern .knopf{max-width:100%}}
 @media print{.ekopf a,.abschrift a{color:inherit;text-decoration:none}h1,h2,h3{break-after:avoid}.zeit{break-inside:avoid}}
+
+/* Schluss der Startseite */
+.alle+.schlusswort{margin:3.5rem 0 2.2rem}.letztes{margin:0 0 3rem}.letztes blockquote{font-size:clamp(1.8rem,3.6vw,2.9rem);line-height:1.2;margin:0 0 .6rem}
+.letztes span{display:inline-block}
